@@ -8,8 +8,8 @@
 This project performs a complete Exploratory Data Analysis (EDA) on a used cars dataset to inspect data quality, clean inconsistencies, calculate descriptive statistics, check for outliers, and visualize key patterns. As specified in the assignment brief, no machine-learning model is built.
 
 ## Files in This Repository
-* **`Salmanul Farizi A_Used_Cars_EDA_Project.ipynb`** — Complete Jupyter Notebook containing data loading, cleaning, statistical analysis, outlier detection, and visualizations.
-* **`Salmanul Farizi A_Used_Cars_EDA_Report.pdf`** — 8-section project report summarizing the methodology, tables, charts, written observations, key findings, limitations, and conclusion.
+* **`Salman_Cars_EDA_Project.ipynb`** — Complete Jupyter Notebook containing data loading, cleaning, statistical analysis, outlier detection, and visualizations.
+* **`Salman_Cars_EDA_Report.pdf`** — 8-section project report summarizing the methodology, tables, charts, written observations, key findings, limitations, and conclusion.
 
 ## Dataset Summary
 * **Source File:** uncleaned_used_cars_eda.csv
@@ -45,6 +45,6 @@ This project performs a complete Exploratory Data Analysis (EDA) on a used cars 
 ## How to Run
 1.⁠ ⁠Open the notebook in Google Colab.\
 2.⁠ ⁠Select *Run all*.\
-3.⁠ ⁠Upload ⁠uncleaned_used_cars_eda.csv when asked.
+3.⁠ Upload ⁠ uncleaned_used_cars_eda.csv ⁠ when asked.
 
 *Libraries*: Pandas, NumPy, Matplotlib, Seaborn
