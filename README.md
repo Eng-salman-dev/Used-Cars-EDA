@@ -45,6 +45,6 @@ This project performs a complete Exploratory Data Analysis (EDA) on a used cars 
 ## How to Run
 1.⁠ ⁠Open the notebook in Google Colab.\
 2.⁠ ⁠Select *Run all*.\
-3.⁠ ⁠Upload ⁠uncleaned_used_cars_eda.csv⁠ when asked.
+3.⁠ ⁠Upload ⁠uncleaned_used_cars_eda.csv when asked.
 
 *Libraries*: Pandas, NumPy, Matplotlib, Seaborn
